@@ -1,0 +1,11 @@
+{
+  "type": "module",
+  "scripts": {
+    "sass": "sass --watch scss/styles.scss:css/styles-new.css",
+    "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "sass": "^1.108.2"
+  }
+}

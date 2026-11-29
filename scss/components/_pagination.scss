@@ -1,0 +1,35 @@
+@use "../abstracts/" as *;
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 40px;
+
+  &__button {
+    color: rgba(255, 255, 255, 0.786);
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: 1px solid $color-accent;
+    background-color: rgba(255, 255, 255, 0.104);
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+    &:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+      border: 1px solid #f2bd6983;
+      &:hover {
+        background-color: rgba(255, 255, 255, 0.104);
+      }
+    }
+    &:hover {
+      background-color: #f2bd693b;
+    }
+  }
+  &__status {
+    color: $color-white;
+    font-size: 13px;
+  }
+}

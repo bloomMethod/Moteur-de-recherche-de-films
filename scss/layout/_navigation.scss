@@ -1,0 +1,57 @@
+@use "../abstracts/" as *;
+
+.navigation {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 20px 100px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.074);
+
+
+  &__link {
+    display: grid;
+    grid-template-columns: 6% 94%;
+    text-decoration: none;
+    align-items: center;
+  }
+  &__icon {
+    font-size: 20px;
+    width: 30px;
+    height: 30px;
+    background-color: $color-accent;
+    font-weight: bold;
+    color: $color-black;
+    text-align: center;
+    border-radius: 10px;
+  }
+  &__name {
+    color: $color-white;
+    font-size: 24px;
+    font-weight: bold;
+    position: relative;
+    bottom: 2px;
+  }
+  &__dot {
+    color: $color-accent;
+    position: relative;
+    top: 2px;
+  }
+  &__tagline {
+    justify-self: flex-end;
+    color: rgba(255, 255, 255, 0.578);
+    font-size: 12px;
+  }
+}
+
+@include mobile {
+  .navigation {
+    width: 100%;
+    padding: 20px 25px;
+    &__link {
+      grid-template-columns: 40px 1fr;
+    }
+    &__tagline {
+      display: none;
+    }
+  }
+}

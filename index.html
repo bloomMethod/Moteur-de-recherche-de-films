@@ -1,28 +1,30 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Cinéfilo | Moteur de recherche de films</title>
-    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/styles-new.css" />
   </head>
   <body>
-    <nav>
-      <div class="logo">
-        <a href="index.html">
-          <div class="img">C</div>
-          <span>cinéfilo<span>.</span></span>
+    <nav class="navigation">
+      <div class="navigation__logo">
+        <a href="index.html" class="navigation__link">
+          <div class="navigation__icon">C</div>
+          <span class="navigation__name"
+            >cinéfilo<span class="navigation__dot">.</span></span
+          >
         </a>
       </div>
-      <p class="prox">Votre prochain film commence ici</p>
+      <p class="navigation__tagline">Votre prochain film commence ici</p>
     </nav>
     <div class="div-content">
-      <header>
-        <div class="left-content">
-          <div class="title">
+      <header class="hero">
+        <div class="hero__left">
+          <div class="hero__eyebrow">
             <h2>── Explorez l'univers du cinéma</h2>
           </div>
-          <div class="content">
+          <div class="hero__content">
             <h1>
               Trouve ta <br />
               <span>prochaine histoire.</span>
@@ -33,52 +35,54 @@
               soirée cinéma.
             </p>
           </div>
-          <div class="buscar">
-            <div class="buscar-wrap">
-              <span>🔎︎</span>
+          <div class="search">
+            <div class="search__wrapper">
+              <span class="search__icon">🔎︎</span>
               <input
+                class="search__input"
                 type="text"
                 name="buscar"
                 id="buscar"
-                placeholder="
-Quel film cherches-tu ?"
+                placeholder="Quel film cherches-tu ?"
               />
-              <button class="btn">Chercher →</button>
+              <button class="search__button" id="btn-buscar">Chercher →</button>
             </div>
           </div>
-          <small>Essaie avec: Interstellar, The Matrix, Dune…</small>
+          <small class="hero__hint"
+            >Essaie avec: Interstellar, The Matrix, Dune…</small
+          >
         </div>
-        <div class="right-content">
-          <img src="img/movies.jpg" alt="" />
+        <div class="hero__right">
+          <img src="img/movies.jpg" alt="" class="hero__image" />
         </div>
       </header>
-      <section class="catalogo">
-        <div class="title">
+      <section class="catalog">
+        <div class="catalog__header">
           <h2>catalogue</h2>
         </div>
-        <div class="content">
-          <h3 class="explorar">Commencez à explorer</h3>
-          <span class="total-results"></span>
+        <div class="catalog__info">
+          <h3 class="catalog__heading" id="explorar">Commencez à explorer</h3>
+          <span class="catalog__total" id="total-results"></span>
         </div>
-        <div class="lista-peliculas">
-          <div class="vacio">
+        <div class="catalog__list" id="lista-peliculas">
+          <div class="catalog__empty">
             <span>✦</span>
             <p>Saisissez le nom d'un film pour voir les résultats ici.</p>
           </div>
         </div>
-        <div class="paginacion"></div>
+        <div class="pagination" id="paginacion"></div>
       </section>
     </div>
-    <footer>
-      <div class="logo">
-        <a href="index.html">
-          <div class="img">C</div>
-          <span>cinéfilo<span>.</span></span>
+    <footer class="footer">
+      <div class="footer__logo">
+        <a href="index.html" class="footer__link">
+          <div class="footer__icon">C</div>
+          <span class="footer__name">cinéfilo<span class="footer__dot">.</span></span>
         </a>
       </div>
-      <span>Conçu pour les amoureux du cinéma. </span>
+      <span class="footer__tagline">Conçu pour les amoureux du cinéma. </span>
     </footer>
 
-    <script src="js/script-v1.js"></script>
+    <script src="js/main.js" type="module"></script>
   </body>
 </html>

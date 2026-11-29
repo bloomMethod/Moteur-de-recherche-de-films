@@ -1,0 +1,80 @@
+@use "../abstracts/" as *;
+
+.catalog {
+  width: 100%;
+  margin: 80px 0px 0px 0px;
+  &__header {
+    font-size: 12px;
+    color: $color-accent;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  &__info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+  &__heading {
+    font-size: 26px;
+    color: $color-white;
+    margin-bottom: 20px;
+  }
+  &__total {
+    justify-self: end;
+    color: rgba(255, 255, 255, 0.363);
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    &--hidden {
+      display: none;
+    }
+  }
+  &__list {
+    height: 100%;
+  }
+  &__empty {
+    text-align: center;
+    padding: 20px 0px;
+    border: 1px dotted rgba(255, 255, 255, 0.212);
+    border-radius: 10px;
+    margin-bottom: 20px;
+    span {
+      display: inline-block;
+      color: $color-accent;
+      font-size: 25px;
+      margin-bottom: 20px;
+    }
+    p {
+      color: rgba(255, 255, 255, 0.649);
+      font-size: 14px;
+    }
+  }
+}
+
+@include mobile {
+  .catalog {
+    width: 100%;
+    margin: 80px 0px 0px 0px;
+    padding: 0px 20px;
+    &__header {
+      font-size: 10px;
+    }
+    &__info {
+      grid-template-columns: 2fr 1fr;
+    }
+    &__heading {
+      font-size: 18px;
+    }
+    &__total {
+      margin-bottom: 20px;
+    }
+    &__empty {
+      span {
+        font-size: 20px;
+      }
+      p {
+        font-size: 12px;
+      }
+    }
+  }
+}

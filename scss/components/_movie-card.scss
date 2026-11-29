@@ -1,0 +1,75 @@
+@use "../abstracts/" as *;
+.catalog__list {
+  &--active {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+  }
+}
+
+.movie-card {
+  display: grid;
+  overflow: hidden;
+  animation: aparecer 0.5s ease both;
+  &__poster {
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.277);
+    border-radius: 10px;
+    height: 300px;
+    &:hover {
+      border-radius: 10px;
+      .movie-card__image {
+        transform: scale(1.15);
+        border: 1px solid rgba(255, 255, 255, 0.277);
+      }
+    }
+  }
+  &__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+  &__image-error {
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    padding: 150px 0px;
+    font-size: 13px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.455);
+    background-color: rgba(255, 255, 255, 0.121);
+  }
+  &__title {
+    color: $color-white;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 15px;
+  }
+  &__year {
+    color: rgba(255, 255, 255, 0.299);
+    font-size: 12px;
+    font-weight: bold;
+  }
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@include mobile {
+  .catalog__list {
+    &--active {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+}

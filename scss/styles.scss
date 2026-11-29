@@ -1,0 +1,17 @@
+//ABSTRACTS
+@use "abstracts";
+
+//BASE
+@use "base/reset";
+
+
+//LAYOUT
+@use "layout/navigation";
+@use "layout/hero";
+@use "layout/footer";
+
+//COMPONENTS
+@use "components/search";
+@use "components/catalog";
+@use "components/movie-card";
+@use "components/pagination";

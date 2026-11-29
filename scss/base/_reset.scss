@@ -1,0 +1,13 @@
+@use "../abstracts" as *;
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: $font-family-base;
+  outline: none;
+}
+
+body{
+    background-color: $color-background;
+}
